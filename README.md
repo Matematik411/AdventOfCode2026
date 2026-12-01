@@ -1,6 +1,6 @@
-# AdventOfCode2025
-Repository for my **Python solutions** for *Advent of Code 2025*.
+# AdventOfCode2026
+Repository for my **Python solutions** for *Advent of Code 2026*.
 
-Author: Nejc Zajc  
-Date: December 2025
-Programming language: Python    
+Author: Nejc Zajc  \
+Date: December 2026 \
+Programming language: Python 
